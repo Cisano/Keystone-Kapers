@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#002455">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="description" content="Keystone Kapers - Segui Harry e catturalo!">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="assets/images/icon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/images/icon.png">
+  <title>Keystone Kapers</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Splash screen -->
+  <div id="splash" class="screen">
+    <img src="assets/images/keystone.png" alt="Keystone Kapers" id="splash-logo">
+  </div>
+
+  <!-- Main game screen -->
+  <div id="game" class="screen hidden">
+    <div id="hud">
+      <div id="lives">
+        <img src="assets/images/elmetto.png" class="life" alt="vita">
+        <img src="assets/images/elmetto.png" class="life" alt="vita">
+        <img src="assets/images/elmetto.png" class="life" alt="vita">
+      </div>
+      <div id="phase-info">Fase <span id="phase-num">1</span></div>
+    </div>
+
+    <div id="grid-container">
+      <div id="grid"></div>
+    </div>
+
+    <div id="message-overlay" class="hidden">
+      <div id="message-box">
+        <div id="message-images"></div>
+        <p id="message-text"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/game.js"></script>
+</body>
+</html>
